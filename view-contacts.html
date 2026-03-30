@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Contacts</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+    <div class="nav-container">
+        <h2 class="logo">EMS</h2>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="new-contact.html">New Contact</a>
+            <a href="view-contacts.html">View All Contacts</a>
+        </div>
+    </div>
+</nav>
+
+<div class="container">
+    <h2>Employee Contacts</h2>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Department</th>
+            <th>Actions</th>
+        </tr>
+
+        <tr>
+            <td>John Doe</td>
+            <td>john@email.com</td>
+            <td>0712345678</td>
+            <td>IT</td>
+            <td>
+                <button onclick="showDetails()">Details</button>
+                <button onclick="editContact()">Edit</button>
+                <button onclick="deleteContact()">Delete</button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Sam Smith</td>
+            <td>samsmith@email.com</td>
+            <td>+254712345678</td>
+            <td>HR</td>
+            <td>
+                <button onclick="showDetails()">Details</button>
+                <button onclick="editContact()">Edit</button>
+                <button onclick="deleteContact()">Delete</button>
+            </td>
+        </tr>
+
+         <tr>
+            <td>Me You</td>
+            <td>meyou@email.com</td>
+            <td>+254787654321</td>
+            <td>Finance</td>
+            <td>
+                <button onclick="showDetails()">Details</button>
+                <button onclick="editContact()">Edit</button>
+                <button onclick="deleteContact()">Delete</button>
+            </td>
+        </tr>
+
+
+    </table>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
